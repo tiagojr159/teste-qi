@@ -1,0 +1,94 @@
+{
+    "participant": "tiago tiago",
+    "startedAt": "2026-07-01T05:33:01.308Z",
+    "finishedAt": "2026-07-01T05:40:12.842Z",
+    "finishReason": "completed",
+    "questionCount": 10,
+    "durationLimitSeconds": 600,
+    "elapsedSeconds": 431,
+    "correct": 8,
+    "percent": 80,
+    "estimatedIq": 118,
+    "answers": [
+        {
+            "questionId": "OD-96",
+            "type": "odd_one",
+            "prompt": "Cinco peças pertencem ao mesmo grupo. Qual posição contém a peça que quebra o padrão?",
+            "selectedOption": 5,
+            "correctOption": 5,
+            "isCorrect": true
+        },
+        {
+            "questionId": "VS-6",
+            "type": "visual_sequence",
+            "prompt": "Observe a regra de mudança das figuras e escolha a peça que vem a seguir.",
+            "selectedOption": 1,
+            "correctOption": 1,
+            "isCorrect": true
+        },
+        {
+            "questionId": "LG-160",
+            "type": "logic",
+            "prompt": "Todos os cartões de Dina são amarelos. Fábio recebeu um cartão de Dina. O que podemos concluir?",
+            "selectedOption": 0,
+            "correctOption": 0,
+            "isCorrect": true
+        },
+        {
+            "questionId": "VS-25",
+            "type": "visual_sequence",
+            "prompt": "Observe a regra de mudança das figuras e escolha a peça que vem a seguir.",
+            "selectedOption": 0,
+            "correctOption": 0,
+            "isCorrect": true
+        },
+        {
+            "questionId": "MX-42",
+            "type": "visual_matrix",
+            "prompt": "Cada linha e coluna segue uma progressão. Escolha a figura que completa o último espaço.",
+            "selectedOption": 1,
+            "correctOption": 0,
+            "isCorrect": false
+        },
+        {
+            "questionId": "VS-14",
+            "type": "visual_sequence",
+            "prompt": "Observe a regra de mudança das figuras e escolha a peça que vem a seguir.",
+            "selectedOption": 2,
+            "correctOption": 2,
+            "isCorrect": true
+        },
+        {
+            "questionId": "VS-28",
+            "type": "visual_sequence",
+            "prompt": "Observe a regra de mudança das figuras e escolha a peça que vem a seguir.",
+            "selectedOption": 1,
+            "correctOption": 3,
+            "isCorrect": false
+        },
+        {
+            "questionId": "MX-76",
+            "type": "visual_matrix",
+            "prompt": "Cada linha e coluna segue uma progressão. Escolha a figura que completa o último espaço.",
+            "selectedOption": 0,
+            "correctOption": 0,
+            "isCorrect": true
+        },
+        {
+            "questionId": "VS-13",
+            "type": "visual_sequence",
+            "prompt": "Observe a regra de mudança das figuras e escolha a peça que vem a seguir.",
+            "selectedOption": 0,
+            "correctOption": 0,
+            "isCorrect": true
+        },
+        {
+            "questionId": "NM-130",
+            "type": "numeric",
+            "prompt": "3, 6, 12, 24, ?",
+            "selectedOption": 2,
+            "correctOption": 2,
+            "isCorrect": true
+        }
+    ]
+}
